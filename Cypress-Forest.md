@@ -8,7 +8,7 @@ The Cypress Forest is a densely packed warm biome with 2 tree species, the Cypre
 
 ## Generation
 
-The Cypress forest is a two part biome mirroring the vanilla Forest:
+The Cypress forest is a two part biome mirroring the vanilla Forest, generating in the temperate zone:
 
  * Cypress Forest (`terrestria:cypress_forest`): The primary wooded area.
  * Wooded Cypress Hills (`terrestria:wooded_cypress_hills`): A more hilly version of the Cypress Forest adding variation and more interesting terrain.
