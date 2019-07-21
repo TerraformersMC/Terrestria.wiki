@@ -7,6 +7,7 @@ Terrestria has many biomes, as of 1.0 we have 12 Primary biomes and 17 sub biome
 Version 1.0:
  * Caldera
  * Cypress Forest
+ * Cypress Swamp
  * Dense Woodlands
  * Hemlock Rainforest
  * Japanese Maple Forest
