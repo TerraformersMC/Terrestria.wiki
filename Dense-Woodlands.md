@@ -8,7 +8,7 @@ The Dense Woodlands is a hot forest biome that contains copious amounts of tall 
 
 ## Generation
 
-The Dense Woodlands is a simple biome comprised of two parts:
+The Dense Woodlands is a simple biome comprised of two parts, generating in the hot/dry climate zone:
 
  * Dense Woodlands (`terrestria:dense_woodlands`): The primary forest area.
  * Dense Woodlands Edge (`terrestria:dense_woodlands_edge`): A bordering zone with fewer trees that transitions into the neighboring biome.
