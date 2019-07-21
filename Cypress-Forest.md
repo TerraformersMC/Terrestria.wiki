@@ -16,3 +16,7 @@ The Cypress forest is a two part biome mirroring the vanilla Forest:
 ## Climate
 
 The Cypress Forest is generated in temperate climates and is often found surrounded by plains and other forests.
+
+## Trivia
+
+The Cypress Forest was the first biome in Terrestria, and is intended to be reminiscent of the Cypress trees from ExtrabiomesXL.
