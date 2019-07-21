@@ -1,7 +1,7 @@
 ### Biomes:
 <ul>
   <li><a href="https://github.com/TerraformersMC/Terrestria/wiki/Caldera">Caldera</a></li>
-  <li>Cypress Forest</li>
+  <li><a href="https://github.com/TerraformersMC/Terrestria/wiki/Cypress-Forest">Cypress Forest</a></li>
   <li>Dense Woodlands</li>
   <li>Hemlock Forest</li>
   <li>Japanese Maple Forest</li>
