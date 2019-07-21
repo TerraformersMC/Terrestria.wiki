@@ -18,3 +18,7 @@ The Caldera has a 33% chance of replacing one of Minecraft's Mountains biomes wi
 ## Climate
 
 The Caldera is situated within cold and icy surroundings, yet the residual heat from the collapsed magma chamber within gives the lake area a near tropical climate, a warm refuge from the snow and ice that line the ridge and foothills.
+
+## Trivia
+
+The Caldera itself is not directly inspired by any existing biome, but it certainly draws much inspiration from other biomes: the beaches mimic those from Beta 1.7.3 and the foothills are significantly inspired by ExtrabiomesXL. Above all, it is a demonstration of the power of Fabric's biome generation.
