@@ -11,8 +11,8 @@ The Rainbow Rainforest is a derivative of the Vanilla Jungle, so it carries the 
 The Rainbow Rainforest has a 33% chance of replacing part of the normal jungle biome and is comprised of 3 parts:
 
  * Rainbow Rainforest (`terrestria:rainbow_rainforest`): The main Jungle derivative.
- * Rainbow Rainforest Lake (`terrestria:rainbow_rainforest`): Lakes with Rainbow Eucalyptus trees growing in them.
- * Rainbow Rainforest Mountains (`terrestria:rainbow_rainforest`): Rainforests arent flat, this variant addresses that.
+ * Rainbow Rainforest Lake (`terrestria:rainbow_rainforest_lake`): Lakes with Rainbow Eucalyptus trees growing in them.
+ * Rainbow Rainforest Mountains (`terrestria:rainbow_rainforest_mountains`): Rainforests arent flat, this variant addresses that.
 
 ## Climate
 
