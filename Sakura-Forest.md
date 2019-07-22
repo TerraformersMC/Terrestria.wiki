@@ -4,14 +4,15 @@
 
 > No, this biome is not inspired by Naruto.
 
-Technical description.
+The Sakura forest is one of the brightest biomes added to Terrestria. Featuring small canopy Sakura trees in bloom with some fallen leaves, this biome is a great place to have wedding pictures taken... Ya know, if it weren't Minecraft.
 
 ## Generation
 
-Biome gen introduction:
+The Sakura Forest is a new biome that is made up of 2 parts:
 
- * Biome (`terrestria:biome`): Biome description.
+ * Sakura Forest (`terrestria:sakura_forest`): The main forested area.
+ * Wooded Sakura Hills (`terrestria:wooded_sakura_hills`): The hilly variant of the main forest.
 
 ## Climate
 
-Climate Info.
+Sakura Forests are a temperate biome, so they'll be often found near other vanilla forests.
