@@ -15,4 +15,4 @@ The Japanese Maple Forest is a simple biome with 2 parts:
 
 ## Climate
 
-The Caldera is a Temperate biome, and is often found near other vanilla forests.
+The Japanese Maple Forest is a Temperate biome, and is often found near other vanilla forests.
