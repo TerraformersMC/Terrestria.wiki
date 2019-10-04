@@ -14,4 +14,4 @@ The Cypress Swamp is a single part biome, generating in the temperate climate zo
 
 ## Climate
 
-The Cypress Swamp is a wet warm biome with plentiful seagrass. Cattails, and cod swimming in the roots of the Bald Cypress trees.
+The Cypress Swamp is a wet and warm biome with plentiful seagrass. Cattails pop up everywhere and cod swim in the roots of the huge Cypress trees.
