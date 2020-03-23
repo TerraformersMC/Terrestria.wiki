@@ -12,7 +12,7 @@ The Volcanic island is made up of 3 parts and has a 10% chance of replacing a de
 
  * Volcanic Island Shore (`terrestria:volcanic_island_shore`): The main part of the biome that replaces the deep ocean.
  * Volcanic Island (`terrestria:volcanic_island`): The central landmass of the island
- * Volcanic Island Beach (`terrestria:volcanic_island_shore`): The beachy surfaces that are mixed into the biome, not scarily next to the ocean. Typically comprised of normal Sand and Black Sand
+ * Volcanic Island Beach (`terrestria:volcanic_island_beach`): The beachy surfaces that are mixed into the biome, not scarily next to the ocean. Typically comprised of normal Sand and Black Sand
 
 ## Climate
 
