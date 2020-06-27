@@ -19,4 +19,12 @@ Terrestria has many biomes, as of 1.0 we have 12 Primary biomes and 17 sub biome
   <li><a href="https://github.com/TerraformersMC/Terrestria/wiki/Snowy-Hemlock-Forest">Snowy Hemlock Forest</a></li>
   <li><a href="https://github.com/TerraformersMC/Terrestria/wiki/Volcanic-Island">Volcanic Island</a></li>
 </ul>
+### Biomes added in 2.0.0:
+<ul>
+  <li><a href="https://github.com/TerraformersMC/Terrestria/wiki/Canyon">Canyon</a></li>
+  <li><a href="https://github.com/TerraformersMC/Terrestria/wiki/Dunes">Dunes</a></li>
+  <li><a href="https://github.com/TerraformersMC/Terrestria/wiki/Lush-Desert">Lush Desert</a></li>
+<li><a href="https://github.com/TerraformersMC/Terrestria/wiki/Oasis">Oasis</a></li>
+  <li><a href="https://github.com/TerraformersMC/Terrestria/wiki/Outback">Outback</a></li>
+</ul>
 
