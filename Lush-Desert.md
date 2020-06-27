@@ -1,6 +1,6 @@
 # Lush Desert
 
-![Lush Desert Image](https://i.gyazo.com/088c57de05082f03787c5afad3a05ec0.png)
+![Lush Desert Image](https://i.gyazo.com/220e07b548ce05ac5fbed2b4d52f61d8.png)
 
 > Hm, I feel like that might be an oxymoron.
 
