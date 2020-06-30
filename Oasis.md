@@ -8,9 +8,9 @@ The Oasis biome was a must-have in the dry update, those little "puddles" that M
 
 ## Generation
 
-The Dunes are a one-part biome, generating in the dry climate zone surrounded by Lush Desert:
+The Oasis biome generates in the center of Lush Desert biomes.
 
- * Oasis (`terrestria:oasis`): The Green and watery Oasis of the Lush Desert biome.
+ * Oasis (`terrestria:oasis`): The Green and watery Oasis found within the Lush Desert biome.
 
 ## Climate
 
