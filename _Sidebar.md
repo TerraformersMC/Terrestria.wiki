@@ -19,3 +19,7 @@
 * [Sakura Forest](Sakura-Forest)
 * [Snowy Hemlock Forest](Snowy-Hemlock-Forest)
 * [Volcanic Island](Volcanic-Island)
+
+## Contributing
+
+* [Branch name conventions](Branches)

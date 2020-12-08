@@ -1,11 +1,13 @@
 # Welcome to the Terrestria wiki!
 
+![Terrestria banner](images/Terrestria-banner.png)
+
 Take a look at our following wiki pages, both for development and general information
 
-### General Info
+## General Info
 
 * [Biomes](Biomes.md)
 
-### Contributing
+## Contributing
 
-Our contributing/branches guide: [Branches](Branches.md)
+* [Branch name conventions](Branches.md)
