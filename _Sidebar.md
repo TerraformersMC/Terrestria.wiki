@@ -20,6 +20,10 @@
 * [Snowy Hemlock Forest](Snowy-Hemlock-Forest)
 * [Volcanic Island](Volcanic-Island)
 
+## Showcase
+
+* [Image Gallery](Gallery)
+
 ## Contributing
 
 * [Branch name conventions](Branches)

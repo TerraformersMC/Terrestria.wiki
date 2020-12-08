@@ -8,6 +8,10 @@ Take a look at our following wiki pages, both for development and general inform
 
 * [Biomes](Biomes)
 
+## Showcase
+
+* [Image Gallery](Gallery)
+
 ## Contributing
 
 * [Branch name conventions](Branches)
