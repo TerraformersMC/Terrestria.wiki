@@ -4,7 +4,7 @@
 
 > Awe; cute little sleepy fox.
 
-At its core, this is a snowy variant to the [Hemlock Rainforest](Hemlock-Rainforest.md), but since it's cold it was granted its own biome.
+At its core, this is a snowy variant to the [Hemlock Rainforest](Hemlock-Rainforest), but since it's cold it was granted its own biome.
 
 ## Generation
 
