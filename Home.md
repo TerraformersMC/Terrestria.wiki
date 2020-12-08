@@ -6,8 +6,8 @@ Take a look at our following wiki pages, both for development and general inform
 
 ## General Info
 
-* [Biomes](Biomes.md)
+* [Biomes](Biomes)
 
 ## Contributing
 
-* [Branch name conventions](Branches.md)
+* [Branch name conventions](Branches)
