@@ -1,6 +1,6 @@
 # Hemlock Rainforest
 
-![Hemlock Rainforest Image](https://i.gyazo.com/2ed10c5535d5be8d2cbcea6503e0e890.png)
+![Hemlock Rainforest Image](images/Hemlock-Rainforest.png)
 
 > The Hemlock Rainforest is a beautiful hilly biome filled to the brim with large hemlock trees that tower above even the clouds! Find yourself a clearing in the forest and build a log cabin.
 
@@ -10,8 +10,8 @@ The Hemlock Rainforest is a biome filled with copious amounts of Hemlock trees. 
 
 The Hemlock Rainforest is a simple biome with 2 parts, generating in temperate climate zones:
 
- * Hemlock Rainforest (`terrestria:hemlock_rainforest`): The primary hilly forest.
- * Hemlock Clearing (`terrestria:hemlock_clearing`): The flatter clearing area of the biome with smaller trees dotted about. Great for building.
+* Hemlock Rainforest (`terrestria:hemlock_rainforest`): The primary hilly forest.
+* Hemlock Clearing (`terrestria:hemlock_clearing`): The flatter clearing area of the biome with smaller trees dotted about. Great for building.
 
 ## Climate
 

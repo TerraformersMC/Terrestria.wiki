@@ -1,6 +1,6 @@
 # Rainbow Rainforest
 
-![Rainbow Rainforest Image](https://i.gyazo.com/378ee26fae7c0232b58e75b9f392a8b7.png)
+![Rainbow Rainforest Image](images/Rainbow-Rainforest.png)
 
 > The most vibrant trees on Earth are called Rainbow Eucalyptus trees, and the ones implemented in this mod are toned down from the real ones in saturation! Wow, that's bright.
 
@@ -10,9 +10,9 @@ The Rainbow Rainforest is a very mountainous derivative of the Vanilla Jungle, c
 
 The Rainbow Rainforest has a 33% chance of replacing part of the normal jungle biome and is comprised of 3 parts:
 
- * Rainbow Rainforest (`terrestria:rainbow_rainforest`): The main Jungle derivative, with extreme mountains.
- * Rainbow Rainforest Lake (`terrestria:rainbow_rainforest_lake`): Lakes with Rainbow Eucalyptus trees growing in them, featuring much flatter terrain.
- * Rainbow Rainforest Mountains (`terrestria:rainbow_rainforest_mountains`): A Rainforest component with even more extreme mountains.
+* Rainbow Rainforest (`terrestria:rainbow_rainforest`): The main Jungle derivative, with extreme mountains.
+* Rainbow Rainforest Lake (`terrestria:rainbow_rainforest_lake`): Lakes with Rainbow Eucalyptus trees growing in them, featuring much flatter terrain.
+* Rainbow Rainforest Mountains (`terrestria:rainbow_rainforest_mountains`): A Rainforest component with even more extreme mountains.
 
 ## Climate
 

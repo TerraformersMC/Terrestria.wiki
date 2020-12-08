@@ -1,6 +1,6 @@
 # Outback
 
-![Outback Image](https://i.gyazo.com/8f2b243c5bc652a5d4829c18d3fe1466.png)
+![Outback Image](images/Outback.png)
 
 > Hop right on off ya dusty c... Oh, wait I can't say that here. See ya later mate.
 
@@ -10,9 +10,9 @@ The Outback is the complete embodiment of an Australian postcard. It takes the d
 
 The Outback is a three-part biome, generating in the dry climate zone:
 
- * Outback (`terrestria:outback`): The main outback body.
- * Outback Uluru (`terrestria:outback_uluru`): The Mountainous hills that spawn in the center of the outback.
- * Outback Bushland (`terrestria:outback_bushland`): The more foliage packed border biome that spawns between the outback and more arid biomes.
+* Outback (`terrestria:outback`): The main outback body.
+* Outback Uluru (`terrestria:outback_uluru`): The Mountainous hills that spawn in the center of the outback.
+* Outback Bushland (`terrestria:outback_bushland`): The more foliage packed border biome that spawns between the outback and more arid biomes.
 
 ## Climate
 

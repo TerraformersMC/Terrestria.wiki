@@ -1,4 +1,7 @@
+# Branches
+
 Welcome to the Terrestria branches guide!
+
 This will be important to those of you that want to contribute to the development of this mod.
 
 Generally speaking out branches are organized in a hierarchy with the root being the overarching domain for the branch. 

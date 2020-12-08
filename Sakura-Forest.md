@@ -1,6 +1,6 @@
 # Sakura Forest
 
-![Sakura Forest Image](https://i.gyazo.com/8c142799b7e6707b2313c53406ffe13f.png)
+![Sakura Forest Image](images/Sakura-Forest.png)
 
 > No, this biome is not inspired by Naruto.
 
@@ -10,8 +10,8 @@ The Sakura forest is one of the brightest biomes added to Terrestria. Featuring 
 
 The Sakura Forest is a simple biome that is made up of 2 parts:
 
- * Sakura Forest (`terrestria:sakura_forest`): The main forested area.
- * Wooded Sakura Hills (`terrestria:wooded_sakura_hills`): The hilly variant of the main forest.
+* Sakura Forest (`terrestria:sakura_forest`): The main forested area.
+* Wooded Sakura Hills (`terrestria:wooded_sakura_hills`): The hilly variant of the main forest.
 
 ## Climate
 

@@ -1,8 +1,8 @@
 # Volcanic Island
 
-![Volcanic Island Image](https://i.gyazo.com/eac2654f1ce8fead7ef383b242b06844.png)
+![Volcanic Island Image](images/Volcanic-Island.png)
 
-> An explorer lucky enough to discover a volcanic island will almost certainly be stunned by its amazing detail and unique terrain. Legend says there are riches surrounding the volcano's magma chamber deep undergound, for those who are brave enough to attempt to excavate around it.
+> An explorer lucky enough to discover a volcanic island will almost certainly be stunned by its amazing detail and unique terrain. Legend says there are riches surrounding the volcano's magma chamber deep underground, for those who are brave enough to attempt to excavate around it.
 
 The Volcanic Island is a hot tropical island biome dotted with Volcanoes, Jungle Palm trees, and 2 custom plants: the Monsteras, and the Indian Paintbrush flower. This biome also introduces Volcanic Rock (Basalt in 1.15 and below), Black Sand, and Andisol. The terrain itself is rather dynamic, featuring cliffs and huge beach areas that mark this biome as very unique.
 
@@ -10,9 +10,9 @@ The Volcanic Island is a hot tropical island biome dotted with Volcanoes, Jungle
 
 The Volcanic island is made up of 3 parts and has a 10% chance of replacing a deep ocean biome:
 
- * Volcanic Island Shore (`terrestria:volcanic_island_shore`): The main part of the biome that replaces the deep ocean.
- * Volcanic Island (`terrestria:volcanic_island`): The central landmass of the island
- * Volcanic Island Beach (`terrestria:volcanic_island_beach`): The beachy surfaces that are mixed into the biome, not scarily next to the ocean. Typically comprised of normal Sand and Black Sand
+* Volcanic Island Shore (`terrestria:volcanic_island_shore`): The main part of the biome that replaces the deep ocean.
+* Volcanic Island (`terrestria:volcanic_island`): The central landmass of the island
+* Volcanic Island Beach (`terrestria:volcanic_island_beach`): The beachy surfaces that are mixed into the biome, not scarily next to the ocean. Typically comprised of normal Sand and Black Sand
 
 ## Climate
 

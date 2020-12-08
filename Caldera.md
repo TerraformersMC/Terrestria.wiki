@@ -1,8 +1,8 @@
 # Caldera
 
-![Caldera Image](https://i.gyazo.com/1ee35deec1b9cc8675c5308b85cd5d18.png)
+![Caldera Image](images/Caldera.png)
 
-> From an outsider's perspective, the Caldera may appear to be a mundane alpine zone with towering yet barren cliffs. Yet, if you hike up to the top, you will instead see a brilliant turquoise lake within, an oasis from the surrounding icy climate. The Caldera marks one of the most unique biomes in the mod, and is a treat to any explorer to come across it.
+> From an outsider's perspective, the Caldera may appear to be a mundane alpine zone with towering yet barren cliffs. Yet, if you hike up to the top, you will instead see a brilliant turquoise lake within, an oasis from the surrounding icy climate. The Caldera marks one of the most unique biomes in Terrestria, and is a treat to any explorer who comes across it.
 
 The Caldera is a high altitude body of water surrounded by a very tall ridge which itself is surrounded by foothills. The ridge itself is dotted with tiny spruce-like redwood and hemlock trees, while the surrounding hills have larger redwood and hemlock trees.
 

@@ -1,6 +1,6 @@
 # Lush Desert
 
-![Lush Desert Image](https://i.gyazo.com/220e07b548ce05ac5fbed2b4d52f61d8.png)
+![Lush Desert Image](images/Lush-Desert.png)
 
 > Hm, I feel like that might be an oxymoron.
 
@@ -10,7 +10,7 @@ The Lush desert is sort of like a desert, but lush. It has a variety of plants l
 
 The Lush Desert is a one-part biome, generating in the dry climate zone:
 
- * Lush Desert (`terrestria:lush_desert`): The Lush Desert.
+* Lush Desert (`terrestria:lush_desert`): The Lush Desert.
 
 ## Climate
 

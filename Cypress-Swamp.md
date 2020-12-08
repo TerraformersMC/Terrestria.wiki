@@ -1,6 +1,6 @@
 # Cypress Swamp
 
-![Cypress Swamp Image](https://i.gyazo.com/16fbcbcd5a1310e267850bedb113bd3f.png)
+![Cypress Swamp Image](images/Cypress-Swamp.png)
 
 > A distant "get out of my swamp" can be heard (if you have Shrek playing in the background on low volume).
 
@@ -10,7 +10,7 @@ The Cypress Swamp combines the eerie feel of the minecraft swamp with the canopy
 
 The Cypress Swamp is a single part biome, generating in the temperate climate zone:
 
- * Cypress Swamp (`terrestria:cypress_swamp`): The primary Swampy area.
+* Cypress Swamp (`terrestria:cypress_swamp`): The primary Swampy area.
 
 ## Climate
 

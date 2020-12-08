@@ -1,6 +1,6 @@
 # Dunes
 
-![Dunes Image](https://i.gyazo.com/d3f56f8ea5293dc4ea767e6a53f8940b.png)
+![Dunes Image](images/Dunes.png)
 
 > I need a drink of water
 
@@ -10,7 +10,7 @@ The Dunes biome is entirely and completely a desert full of rolling hills of san
 
 The Dunes are a one-part biome, generating in the dry climate zone:
 
- * Dunes (`terrestria:dunes`): Dunes.
+* Dunes (`terrestria:dunes`): Dunes.
 
 ## Climate
 
